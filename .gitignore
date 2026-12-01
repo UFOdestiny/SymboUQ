@@ -1,0 +1,31 @@
+# Private manuscript and analysis files
+/archived/
+/backup/
+/camera_ready/
+/latex/
+/assets/*
+!/assets/framework.png
+/jobs/paper_comparisons.sh
+/scripts/benchmark_fair.py
+/scripts/constraint_counterfactual.py
+/scripts/constraint_diagnostics.py
+/scripts/make_determinacy_trace_fig.py
+/scripts/paper_*.py
+/scripts/report_main_table.py
+/scripts/risk_coverage.py
+/scripts/sampling_baselines.py
+/utils/results.py
+
+# Generated files and local environments
+/symbouq
+/artifacts
+*.log
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+
+# Local credentials
+.env
+.env.*
+!.env.example
